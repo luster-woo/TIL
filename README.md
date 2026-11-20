@@ -1,43 +1,18 @@
-# 📚 SSAFY 1학기 TIL (Today I Learned)
+# TIL — SSAFY 1학기 학습 기록
 
-> 비전공자로 시작한 삼성 청년 SW·AI 아카데미(SSAFY) 1학기 학습 기록입니다.
-> Python 기초부터 알고리즘, 웹 백엔드(Django/DRF), 프론트엔드(Vue.js), 생성형 AI/LLM 이론까지
-> 매일 학습한 내용을 정리하고, 실습 과정에서 마주친 문제와 해결 과정을 기록했습니다.
+비전공자로 시작한 삼성 청년 SW·AI 아카데미(SSAFY) 15기 1학기에 배운 것을 날짜별로 정리한 기록입니다. Python 기초부터 알고리즘, 웹 백엔드(Django·DRF), 프론트엔드(Vue.js), 생성형 AI·LLM 이론까지 2026년 1월부터 6월까지 95일분이 있습니다.
 
-![Total](https://img.shields.io/badge/Total%20Records-95-blue?style=flat-square)
-![Period](https://img.shields.io/badge/Period-2026.01~2026.06-lightgrey?style=flat-square)
-![Track](https://img.shields.io/badge/Track-비전공-orange?style=flat-square)
+## 소개
 
-<br>
-
-## 🛠 Tech Stack
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
-![DjangoREST](https://img.shields.io/badge/Django%20REST%20Framework-ff1709?style=flat-square&logo=django&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-07405E?style=flat-square&logo=sqlite&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Markdown](https://img.shields.io/badge/Markdown-000000?style=flat-square&logo=markdown&logoColor=white)
-
-<br>
-
-## 🧭 About
-
-- **과정**: 삼성 청년 SW·AI 아카데미(SSAFY) 15기 · 비전공 트랙
-- **기간**: 2026.01 ~ 2026.06 (1학기)
-- **기록 방식**: Notion에 매일 수업 내용을 정리한 뒤, 이 저장소로 옮겨 Git으로 버전 관리
-- **작성 원칙**
-  - 하루도 빠짐없이 그날 배운 핵심 개념과 실습 코드를 정리
+- 과정: 삼성 청년 SW·AI 아카데미(SSAFY) 15기 · 비전공 트랙
+- 기간: 2026.01 ~ 2026.06 (1학기)
+- 기록 방식: Notion에 매일 수업 내용을 정리한 뒤, 이 저장소로 옮겨 Git으로 버전 관리
+- 작성 원칙
+  - 그날 배운 핵심 개념과 실습 코드를 날짜별 파일 하나로 정리
   - 강의 자료의 스크린샷/다이어그램은 가능한 한 실제 코드 블록·표·텍스트로 재구성하여 가독성과 재사용성을 높임
   - 같은 날 여러 주제를 학습한 경우 `##` 소제목으로 구분하여 하나의 파일에 통합 정리
 
-<br>
-
-## 🗂 Curriculum Roadmap
+## 커리큘럼
 
 | 기간 | 구분 | 주요 내용 |
 | --- | --- | --- |
@@ -55,9 +30,7 @@
 | 05.26 ~ 06.05 | Vue.js 기초 | SPA/CSR, Template Syntax, Computed/Watch, 컴포넌트, 데이터 시각화 |
 | 06.01 ~ 06.12 | Vue + DRF 연동 | Props/Emit, Router, Pinia(상태관리), Vue-DRF 인증 연동, JWT |
 
-<br>
-
-## 📁 Folder Structure
+## 폴더 구조
 
 ```
 TIL/
@@ -71,9 +44,7 @@ TIL/
 
 각 폴더에는 날짜별 `YYYY-MM-DD.md` 파일이 있으며, 하루에 두 개 이상의 주제를 학습한 경우 하나의 파일 안에 `## 주제명`으로 구분되어 있습니다.
 
-<br>
-
-## 📖 목차 (Table of Contents)
+## 목차
 
 <details>
 <summary><b>2026년 1월 (15일) — Python 기초</b></summary>
@@ -218,12 +189,8 @@ TIL/
 
 </details>
 
-<br>
+## 배운 점
 
-## 🌱 배운 점
-
-- **비전공자로서의 기초 다지기**: Python 문법조차 낯설었던 1월을 지나, 알고리즘 문제 풀이와 웹 개발(Django, DRF, Vue.js)까지 스스로 실습하며 코드로 구현할 수 있는 범위를 넓혀갔습니다.
-- **꾸준한 기록의 힘**: 매일 배운 내용을 그날 정리하는 습관을 들이면서, 이후 프로젝트에서 막히는 부분을 다시 찾아볼 때 TIL이 실질적인 레퍼런스 역할을 했습니다.
-- **AI 도구 활용**: 알고리즘·웹 개발 커리큘럼과 별도로 생성형 AI/LLM 이론(Transformer, Fine-tuning, LangGraph 등)을 함께 학습하며, AI 시대의 개발자로서 필요한 이해도를 넓혔습니다.
-
-<br>
+- 비전공자로서의 기초 다지기: Python 문법조차 낯설었던 1월을 지나, 알고리즘 문제 풀이와 웹 개발(Django, DRF, Vue.js)까지 스스로 실습하며 코드로 구현할 수 있는 범위를 넓혀갔습니다.
+- 꾸준한 기록의 힘: 매일 배운 내용을 그날 정리하는 습관을 들이면서, 이후 프로젝트에서 막히는 부분을 다시 찾아볼 때 TIL이 실질적인 레퍼런스 역할을 했습니다.
+- AI 도구 활용: 알고리즘·웹 개발 커리큘럼과 별도로 생성형 AI/LLM 이론(Transformer, Fine-tuning, LangGraph 등)을 함께 학습하며, AI 시대의 개발자로서 필요한 이해도를 넓혔습니다.
