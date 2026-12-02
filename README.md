@@ -1,4 +1,4 @@
-# TIL — 삼성청년SW·AI아카데미 1학기 학습 기록
+# TIL: 삼성청년SW·AI아카데미 1학기 학습 기록
 
 비전공자로 시작한 삼성청년SW·AI아카데미 15기 1학기에 배운 것을 날짜별로 정리한 기록입니다. Python 기초부터 알고리즘, 웹 백엔드(Django·DRF), 프론트엔드(Vue.js), 생성형 AI·LLM 이론까지 2026년 1월부터 6월까지 95일분이 있습니다.
 
@@ -47,7 +47,7 @@ TIL/
 ## 목차
 
 <details>
-<summary><b>2026년 1월 (15일) — Python 기초</b></summary>
+<summary><b>2026년 1월 (15일): Python 기초</b></summary>
 
 | 날짜 | 주요 학습 내용 |
 | --- | --- |
@@ -70,7 +70,7 @@ TIL/
 </details>
 
 <details>
-<summary><b>2026년 2월 (16일) — 알고리즘 & 웹 기초</b></summary>
+<summary><b>2026년 2월 (16일): 알고리즘 & 웹 기초</b></summary>
 
 | 날짜 | 주요 학습 내용 |
 | --- | --- |
@@ -94,7 +94,7 @@ TIL/
 </details>
 
 <details>
-<summary><b>2026년 3월 (19일) — 알고리즘 심화 & 딥러닝/LLM</b></summary>
+<summary><b>2026년 3월 (19일): 알고리즘 심화 & 딥러닝/LLM</b></summary>
 
 | 날짜 | 주요 학습 내용 |
 | --- | --- |
@@ -121,7 +121,7 @@ TIL/
 </details>
 
 <details>
-<summary><b>2026년 4월 (18일) — Django 웹 백엔드</b></summary>
+<summary><b>2026년 4월 (18일): Django 웹 백엔드</b></summary>
 
 | 날짜 | 주요 학습 내용 |
 | --- | --- |
@@ -147,7 +147,7 @@ TIL/
 </details>
 
 <details>
-<summary><b>2026년 5월 (18일) — Django 심화, DRF, JS, Vue 입문</b></summary>
+<summary><b>2026년 5월 (18일): Django 심화, DRF, JS, Vue 입문</b></summary>
 
 | 날짜 | 주요 학습 내용 |
 | --- | --- |
@@ -173,7 +173,7 @@ TIL/
 </details>
 
 <details>
-<summary><b>2026년 6월 (9일) — Vue.js + DRF 연동</b></summary>
+<summary><b>2026년 6월 (9일): Vue.js + DRF 연동</b></summary>
 
 | 날짜 | 주요 학습 내용 |
 | --- | --- |
